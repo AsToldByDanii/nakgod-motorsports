@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://astoldbydanii.com/nakgod-motorsports/sitemap.xml
